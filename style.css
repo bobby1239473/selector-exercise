@@ -25,7 +25,7 @@ div p {
     font-size: 30px;
 }
 
-input [type="email"] {
+input[type="email"] {
     background-color: #808080;
 }
 
@@ -37,5 +37,6 @@ input [type="email"] {
 h1 {color: navy;
 }
 
-p {3div}
-background-color: hotpink;
+div:nth-of-type(3) p {
+    background-color: hotpink;
+}
