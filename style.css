@@ -1,0 +1,41 @@
+body {background-color: #CED4D8;
+}
+h1 {
+    background-color: #AC6AC7;
+
+}
+
+h2 {color: rgb(255,165,0);}
+
+li {color: blue;
+}
+
+p {color: gold;
+}
+
+.first {
+    background-color: #fff;
+}
+
+#important {
+    border: 3px dashed #0000FF;
+}
+
+div p {
+    font-size: 30px;
+}
+
+input [type="email"] {
+    background-color: #808080;
+}
+
+#important:first-letter {
+    color: #00FF00;
+    font-size: 90px;
+}
+
+h1 {color: navy;
+}
+
+p {3div}
+background-color: hotpink;
